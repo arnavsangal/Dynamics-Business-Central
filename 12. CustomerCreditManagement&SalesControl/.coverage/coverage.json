@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 1,
+  "coverageData": [],
+  "testStatus": {
+    "50132|ifCreditLimitExceed": 0,
+    "50140|SalesOrderCanBePosted": 1
+  }
+}
