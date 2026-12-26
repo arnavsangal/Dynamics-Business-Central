@@ -1,0 +1,13 @@
+# AL compiler cache and downloaded symbols
+.alcache/
+.alpackages/
+
+# Compiled extensions
+*.app
+
+# Rapid application development state
+rad.json
+
+# Test coverage and debugger snapshots
+.coverage/
+.snapshots/

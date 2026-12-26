@@ -1,0 +1,32 @@
+{
+  "id": "f6e84325-b049-4d3d-9d38-69a1a9984954",
+  "name": "TaskExcelTempSO",
+  "publisher": "Arnav Sangal",
+  "version": "1.0.0.0",
+  "brief": "",
+  "description": "",
+  "privacyStatement": "",
+  "EULA": "",
+  "help": "",
+  "url": "",
+  "logo": "",
+  "dependencies": [],
+  "screenshots": [],
+  "platform": "1.0.0.1",
+  "application": "28.0.0.0",
+  "idRanges": [
+    {
+      "from": 60300,
+      "to": 60349
+    }
+  ],
+  "resourceExposurePolicy": {
+    "allowDebugging": true,
+    "allowDownloadingSource": true,
+    "includeSourceInSymbolFile": true
+  },
+  "runtime": "17.0",
+  "features": [
+    "NoImplicitWith"
+  ]
+}
